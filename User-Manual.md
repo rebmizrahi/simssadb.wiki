@@ -1,4 +1,4 @@
-# Welcome to SimssaDB! This page will explain how to use SimssaDB from a user's perspective without delving in to the backend. 
+Welcome to SimssaDB! This page will explain how to use SimssaDB from a user's perspective without delving in to the backend. 
 
 ## Search
 ![search_page](https://github.com/rebmizrahi/simssadb/assets/77650832/a51300f8-682b-413b-b6f8-8f497ac7a1ed)
