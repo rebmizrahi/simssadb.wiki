@@ -37,4 +37,4 @@ A **Feature File** is a file containing all the features extracted from a symbol
 
 As mentionned, a [**Software**](https://elvis-project.github.io/simssadb/html/modules/models.html#database.models.Software) maps one-to-many Encoding and Validator Workflows, Extracted Features, Feature Files containing features extracted with this Software, and Feature Types that can be extracted with this software.
 
-An [**Experimental Study**] is an empirical study based on a particular [**Research Corpus**](https://elvis-project.github.io/simssadb/html/modules/models.html#database.models.ResearchCorpus). 
+An [**Experimental Study**](https://elvis-project.github.io/simssadb/html/modules/models.html#database.models.ExperimentalStudy) is an empirical study based on a particular [**Research Corpus**](https://elvis-project.github.io/simssadb/html/modules/models.html#database.models.ResearchCorpus). 
