@@ -42,7 +42,7 @@ As mentioned, a [**Software**](https://elvis-project.github.io/simssadb/html/mod
 An [**Experimental Study**](https://elvis-project.github.io/simssadb/html/modules/models.html#database.models.ExperimentalStudy) is an empirical study based on a particular [**Research Corpus**](https://elvis-project.github.io/simssadb/html/modules/models.html#database.models.ResearchCorpus). 
 
 ## Future Work
-The ERD below shows our future plans for the database architecture. Note the difference around Source Instantiation; they will link Sources to Text Files, Audio Files, and Image Files, with encoding software specific to that type of file.
+The ERD below shows our future plans for the database architecture. Note the difference around Source Instantiation; they will link Sources to Text Files, Audio Files, Image Files, and the already-implemented Symbolic Files, with encoding software specific to that type of file.
 ![SIMSSA DB ERD 1_4_3](https://github.com/rebmizrahi/simssadb/assets/77650832/6ba6e047-9d40-495c-9eda-0a3a6230204e)
 
  
