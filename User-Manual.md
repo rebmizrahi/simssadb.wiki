@@ -1,15 +1,23 @@
 Welcome to SimssaDB! This page will explain how to use SimssaDB from a user's perspective without delving in to the backend. 
 
 ## Search
-![search_page](https://github.com/rebmizrahi/simssadb/assets/77650832/a51300f8-682b-413b-b6f8-8f497ac7a1ed)
 
-You may search or browse for the piece that you want via content or metadata. Enter a word to query for in the <span style="color: #1e8449 ">search bar</span> and apply filters as desired before clicking <span style="color: #3c96f5  ">filter</span>. To search by content extracted by jSymbolic, filter by <span style="color: #bb8fce ">features</span>  by clicking any label - e.g. Chords and Verical Interval Features - which will show a drop-down screen that allows for specifying feature-range searches via a slider.
+You may search or browse for the piece that you want via content or metadata. Enter a word to query for in the search bar and apply filters as desired before clicking filter. To search by content extracted by jSymbolic, filter by features  by clicking any label on the right hand side, such as Chords and Vertical Interval Features, which will show a drop-down screen that allows for specifying feature-range searches via a slider.
+
+![Search page screenshot](https://github.com/rebmizrahi/simssadb/assets/77650832/646cfdf6-1b65-4320-867b-39001d1af88d)
+
+### Filters:
+You may filter your search results by the options on the left hand side when applicable. Genre (Type of work) refers to the type of musical work, like Song, Mass, and Motet, while Genre (Style) can refer to styles such as Renaissance.
+
+### Features:
+A feature is quantitative information that measures a characteristic of a segment of music in a simple, consistent and precisely-defined way. As features are represented numerically, you can filter for ranges of features. For example, filter for musical works less than a minute long; with at least two independent voices; with at least 20 pitches; and so on.
+The measurements of features vary. Duration is measured in seconds. Amount of a feature is measured against the total amount in the piece; i.e., amount of staccato represents the number of notes with a duration less than 0.1 seconds, divided by the total number of notes in the piece. Prevalence is also a fraction; i.e., prevalence of the most common pitch refers to the fraction of notes that correspond to the most common pitch.
+For more explanation on features, visit [jSymbolic's manual](https://jmir.sourceforge.net/manuals/jSymbolic_manual/home.html), which explains the features that may be extracted by the software.
 
 ## Download
-Once you locate the file(s) you would like to download, <span style="color: #09bb4c  "> add the file to cart</span> in one of the following ways.
+Once you locate the file(s) you would like to download, you may add the file to your cart by clicking the downwards-pointing arrow to reveal the green '+' button directly from the search page as seen in the below image. You may also click the file to view more information and use the same green '+' button from that page.
 
-![add_from_info](https://github.com/rebmizrahi/simssadb/assets/77650832/d1a8223e-3915-47fa-9d58-49c2b48b78af)
-![add_from_search](https://github.com/rebmizrahi/simssadb/assets/77650832/c58da333-714e-4243-baba-7850a10b3c0c)
+![237157660-c58da333-714e-4243-baba-7850a10b3c0c](https://github.com/rebmizrahi/simssadb/assets/77650832/79db196d-99ac-4284-95c2-c61ed053af3f)
 
 Download the files that you have added to your cart by clicking the Download Cart tab, where you may review your downloads and select the Download Your Cart! button.
 
